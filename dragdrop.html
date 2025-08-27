@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="drag.css">
+</head>
+<body>
+    <div class="hero">
+        <nav>
+            <img src="amarok.png" class="logo">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <img src="PicsArt_01-30-10.24.41.png" class="user-pic" onclick="toggleMenu()">
+            <div class="sub-menu-wrap" id="subMenu">
+                <div class="sub-menu">
+                    <div class="user-info">
+                        <img src="PicsArt_01-30-10.24.41.png">
+                        <h2>AmanuelMelkamu</h2>
+                        </div><hr>
+                    <a href="#" class="sub-menu-link">
+                        <img src="account.png" alt="Edit Profile">
+                        <p>Edit Profile</p>
+                        <span><span><img src="right-arrow.png"></span></span>
+                       
+                        <a href="#" class="sub-menu-link">
+                        <img src="setting.png" alt="Setting & Privacy">
+                        <p>Setting & Privacy</p>
+                        <span><img src="right-arrow.png"></span>
+                        
+                        <a href="#" class="sub-menu-link">
+                        <img src="question.png" alt="Help & Support">
+                        <p>Help & Support</p>
+                        <span><img src="right-arrow.png"></span>
+                        
+                        <a href="#" class="sub-menu-link">
+                        <img src="logout.png" alt="LOG OUT">
+                        <p>LOG OUT</p>
+                       <span><img src="right-arrow.png"></span>
+                    </div>
+            </div>
+        </nav>
+    </div>
+    <script>
+        let subMenu = document.getElementById("subMenu");
+
+        function  toggleMenu(){
+            subMenu.classList.toggle("open-menu");
+        }
+    </script>
+</body>
+</html>
